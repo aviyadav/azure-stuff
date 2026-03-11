@@ -1,0 +1,44 @@
+[package]
+name = "azure-event-hub"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "producer"
+path = "src/bin/producer.rs"
+
+[[bin]]
+name = "consumer"
+path = "src/bin/consumer.rs"
+
+[dependencies]
+# Azure SDK for Event Hubs (latest stable)
+azure_messaging_eventhubs = "0.12"
+azure_identity = "0.33"
+azure_core = { version = "0.33", default-features = false }
+
+# Async runtime
+tokio = { version = "1", features = ["full"] }
+
+# Futures stream utilities
+futures = "0.3"
+
+# Environment variable loading from .env file
+dotenvy = "0.15"
+
+# Serialization / deserialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# Structured logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+
+# Ergonomic error handling
+anyhow = "1"
+
+# Timestamps
+chrono = { version = "0.4", features = ["serde"] }
+
+# UUID generation for correlation IDs
+uuid = { version = "1", features = ["v4"] }

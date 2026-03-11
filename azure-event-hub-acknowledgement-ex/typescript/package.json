@@ -1,0 +1,29 @@
+{
+  "name": "azure-event-hub-acknowledgement-ex",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript sender/receiver example for Azure Event Hubs with checkpointing",
+  "scripts": {
+    "send": "tsx ts_sender.ts",
+    "receive": "tsx ts_receiver.ts",
+    "build": "tsc -p tsconfig.json",
+    "start:send": "node dist/ts_sender.js",
+    "start:receive": "node dist/ts_receiver.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@azure/core-auth": "^1.10.1",
+    "@azure/event-hubs": "^6.0.3",
+    "@azure/eventhubs-checkpointstore-blob": "^2.0.0",
+    "@azure/storage-blob": "^12.25.0",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/ws": "^8.5.13",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

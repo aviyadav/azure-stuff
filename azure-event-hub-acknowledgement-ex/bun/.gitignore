@@ -1,0 +1,22 @@
+# Secret / local configuration — never commit real credentials
+.env
+
+# Bun install artefacts
+node_modules/
+
+# TypeScript build output
+dist/
+*.js.map
+
+# Bun binary cache
+.bun/
+
+# OS artefacts
+.DS_Store
+Thumbs.db
+
+# Editor directories
+.vscode/
+.idea/
+*.swp
+*.swo

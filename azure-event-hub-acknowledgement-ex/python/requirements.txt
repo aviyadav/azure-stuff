@@ -1,0 +1,4 @@
+azure-eventhub>=5.11.0
+azure-eventhub-checkpointstoreblob-aio>=1.1.4
+azure-storage-blob>=12.19.0
+python-dotenv>=1.0.1
